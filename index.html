@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="light">
+    <div class="container">
+      <div class="header">
+        <h1>📝 Notes App</h1>
+        <div class="header-actions">
+          <button class="theme-toggle" id="themeToggle">🌙</button>
+          <button class="btn btn-secondary" id="exportBtn">Export All</button>
+          <button class="btn btn-primary" id="newNoteBtn">+ New Note</button>
+        </div>
+      </div>
+
+      <div class="main">
+        <div class="sidebar">
+          <div class="sidebar-header">
+            <input
+              type="text"
+              class="search-box"
+              id="searchBox"
+              placeholder="Search notes..."
+            />
+          </div>
+          <div class="notes-list" id="notesList">
+            <div class="empty-state">No notes yet. Create your first note!</div>
+          </div>
+        </div>
+
+        <div class="editor" id="editor">
+          <div class="editor-empty">
+            <div class="editor-empty-icon">📄</div>
+            <p>Select a note or create a new one</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="deleteModal">
+      <div class="modal-content">
+        <div class="modal-title">Delete Note?</div>
+        <p>
+          Are you sure you want to delete this note? This action cannot be
+          undone.
+        </p>
+        <div class="modal-actions">
+          <button class="btn btn-secondary" id="cancelDelete">Cancel</button>
+          <button class="btn btn-danger" id="confirmDelete">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
